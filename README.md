@@ -131,7 +131,3 @@ Details, cycle-accurate traces from simulation and the design rationale are in [
 - No `AWPROT`/`ARPROT`, IDs or exclusive access.
 - Sub-word byte offsets alias to their word.
 - Verified by simulation, lint and synthesis only; no timing closure, gate-level or formal proof.
-
-## License
-
-Add a `LICENSE` file of your choice and name it here.

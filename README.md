@@ -121,7 +121,7 @@ Shim contract in brief:
 | Mutation testing | 25 / 25 injected bugs detected |
 | Static checks | Verilator `-Wall` lint clean, Yosys synthesis with no latches (139 flip-flops, 295 cells) |
 
-Details, cycle-accurate traces from simulation and the design rationale are in [`docs/DOCUMENTATION.pdf`](docs/DOCUMENTATION.pdf).
+Details, cycle-accurate traces from simulation and the design rationale are in [`doc/DOCUMENTATION.pdf`](doc/DOCUMENTATION.pdf).
 
 ## Limitations
 

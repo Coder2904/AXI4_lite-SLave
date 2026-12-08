@@ -37,7 +37,7 @@ The slave handles the five AXI channels (AW, W, B, AR, R) with independent hands
 │   ├── run_all.sh             # regression: 5 configurations x several seeds
 │   └── mutation_test.sh       # injects 25 deliberate bugs
 ├── docs/
-│   └── DOCUMENTATION.md       # full design + verification documentation
+│   └── DOCUMENTATION.pdf      # full design + verification documentation
 ├── sim/                       # logs from the last runs (build output is git-ignorable)
 └── Makefile
 ```
@@ -121,7 +121,7 @@ Shim contract in brief:
 | Mutation testing | 25 / 25 injected bugs detected |
 | Static checks | Verilator `-Wall` lint clean, Yosys synthesis with no latches (139 flip-flops, 295 cells) |
 
-Details, cycle-accurate traces from simulation and the design rationale are in [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md).
+Details, cycle-accurate traces from simulation and the design rationale are in [`docs/DOCUMENTATION.pdf`](docs/DOCUMENTATION.pdf).
 
 ## Limitations
 
